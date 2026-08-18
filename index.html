@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Product Explorer</h1>
+
+        <div class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <select id="categorySelect">
+                <option value="all">All Categories</option>
+            </select>
+
+        </div>
+
+        <p id="statusMessage">Loading products...</p>
+
+        <div id="productContainer"></div>
+
+        <div class="statistics">
+
+            <h2>Statistics</h2>
+
+            <p>
+                Products Found:
+                <span id="productCount">0</span>
+            </p>
+
+            <p>
+                Average Price:
+                $<span id="averagePrice">0</span>
+            </p>
+
+            <p>
+                Total Value:
+                $<span id="totalValue">0</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
